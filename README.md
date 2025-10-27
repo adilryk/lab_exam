@@ -40,7 +40,7 @@ Sequential Processing Time: 0.54 seconds
 
 ⚡ Task 2 — Parallel Processing
 
-Processes images using multiple CPU cores via multiprocessing.Pool.
+Processes images using multiple CPU cores via multiprocessing.Pool
 
 Uses:
 
