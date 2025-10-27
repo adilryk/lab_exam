@@ -1,21 +1,24 @@
-# lab_exam
-🧠 Parallel & Distributed Image Processing (PDC Mid exam)
+# 🧠 Parallel & Distributed Image Processing (PDC Mid Exam)
 
+This project demonstrates **sequential**, **parallel**, and **distributed** image processing using Python.  
+Each image is resized and watermarked using CPU-based multiprocessing to compare performance.
 
- 📂 Project Structure
+---
+
+## 📂 Project Structure
 pdc_mid/
 │
-├── images_dataset/              # Input image dataset (subfolders allowed)
-├── output_sequential/           # Output from sequential processing
-├── output_parallel/             # Output from parallel processing
-├── output_distributed/          # Output from distributed processing
+├── images_dataset/ # Input image dataset (subfolders allowed)
+├── output_sequential/ # Output from sequential processing
+├── output_parallel/ # Output from parallel processing
+├── output_distributed/ # Output from distributed processing
 │
-├── sequential_process.py        # Task 1: Sequential image processing
-├── parallel_process.py          # Task 2: Parallel image processing using multiprocessing.Pool
-├── distributed_process.py       # Task 3: Simulated distributed processing using multiple nodes
+├── sequential_process.py # Task 1: Sequential image processing
+├── parallel_process.py # Task 2: Parallel image processing using multiprocessing.Pool
+├── distributed_process.py # Task 3: Simulated distributed processing using multiple nodes
 │
-├── report.pdf                   # Task 4: Final Report (Comparison + Discussion)
-└── README.md                    # GitHub documentation file
+├── report.pdf # Task 4: Final Report (Comparison + Discussion)
+└── README.md # GitHub documentation file
 
 ⚙️ System Requirements
 
