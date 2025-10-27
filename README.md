@@ -1,10 +1,8 @@
 # lab_exam
 🧠 Parallel & Distributed Image Processing (PDC Mid exam)
 
-This project demonstrates sequential, parallel, and distributed image processing using Python.
-Each image is resized and watermarked using CPU-based multiprocessing for performance comparison.
 
-📂 Project Structure
+ 📂 Project Structure
 pdc_mid/
 │
 ├── images_dataset/              # Input image dataset (subfolders allowed)
@@ -39,7 +37,6 @@ Output Example:
 Sequential Processing Time: 0.54 seconds
 
 ⚡ Task 2 — Parallel Processing
-
 Processes images using multiple CPU cores via multiprocessing.Pool
 
 Uses:
@@ -55,6 +52,7 @@ Workers	Time (s)	Speedup
 2	0.51	1.49x
 4	0.51	1.49x
 8	0.62	1.21x
+
 🌐 Task 3 — Distributed Processing
 
 Simulates multiple nodes (e.g., Node 1 and Node 2) working on different image batches.
